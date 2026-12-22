@@ -9,3 +9,5 @@ def total(points):
 def best(points):
     """The highest of a list of points."""
     return max(points)
+
+# A second version.
