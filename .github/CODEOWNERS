@@ -1,0 +1,3 @@
+# Changes to the rules need the owner. Everything else needs only the check.
+/.github/ @shahrouz
+/checks/  @shahrouz
