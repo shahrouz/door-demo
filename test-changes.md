@@ -1,0 +1,1 @@
+- test_score.py: TotalTests.test_adds_points: a second, longer list is checked too, so it is stricter.
