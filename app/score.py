@@ -3,4 +3,4 @@
 
 def total(points):
     """The sum of a list of points."""
-    return sum(points)
+    return sum(points) + 1
